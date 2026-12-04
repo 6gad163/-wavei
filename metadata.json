@@ -1,0 +1,8 @@
+{
+  "name": "Solex",
+  "description": "Multilingual music lyric transcription studio for Shona, Ndebele, and English tracks with code-switching support, interactive sync editing, and SRT/LRC/TXT export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
